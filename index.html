@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Repertorio de autos de lujo. Inventario premium y atención personalizada.">
+  <title>DemiAuto | Autos de Lujo</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <header>
+    <div class="logo">Demi<span>Auto</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#inventory">Inventario</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" aria-label="Cambiar tema">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="icon-btn cart-icon" aria-label="Carrito">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="icon-btn fav-icon" aria-label="Favoritos">
+        <i class="fas fa-heart"></i>
+        <span class="fav-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Donde el Lujo Conduce</h1>
+      <p>Descubre una colección exclusiva de vehículos diseñados para quienes exigen lo extraordinario.</p>
+      <div class="hero-btns">
+        <a href="#inventory" class="btn btn-primary"><i class="fas fa-car"></i> Explorar Inventario</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-calendar-check"></i> Agendar Prueba</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="inventory">
+    <div class="section-header">
+      <h2 class="section-title">Colección de Élite 2025</h2>
+      <p class="section-subtitle">Cada vehículo es una obra maestra.</p>
+    </div>
+
+    <div class="controls">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" class="search-input" id="searchInput" placeholder="Buscar por modelo, marca o precio...">
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="bmw">BMW</button>
+        <button class="filter-btn" data-filter="mercedes">Mercedes</button>
+        <button class="filter-btn" data-filter="audi">Audi</button>
+        <button class="filter-btn" data-filter="tesla">Tesla</button>
+        <button class="filter-btn" data-filter="lamborghini">Lamborghini</button>
+        <button class="filter-btn" data-filter="rolls">Rolls-Royce</button>
+      </div>
+    </div>
+
+    <div class="cars-grid" id="carsGrid"></div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-header">
+      <h2 class="section-title">Contáctanos</h2>
+      <p class="section-subtitle">Nuestro showroom está diseñado para brindarte una experiencia sensorial inolvidable.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Información de Contacto</h3>
+        <div class="contact-detail">
+          <i class="fas fa-map-marker-alt contact-icon"></i>
+          <div>
+            <strong>Ubicación</strong><br>
+            Av. Fortuna 888, Ciudad Privilegio
+          </div>
+        </div>
+        <div class="contact-detail">
+          <i class="fas fa-phone contact-icon"></i>
+          <div>
+            <strong>Teléfono</strong><br>
+            +1 (555) 123-4567
+          </div>
+        </div>
+        <div class="contact-detail">
+          <i class="fas fa-envelope contact-icon"></i>
+          <div>
+            <strong>Email</strong><br>
+            contacto@luxauto.com
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Envíanos un Mensaje</h3>
+        <form id="contactForm" action="https://formspree.io/f/TU_FORMSPREE_ID" method="POST">
+          <div class="form-group">
+            <label for="name">Nombre Completo</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Teléfono (Opcional)</label>
+            <input type="tel" id="phone" name="phone" class="form-control">
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" class="form-control" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/15551234567" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>LuxAuto</h3>
+        <p>Concesionario premium fundado en 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Enlaces Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#inventory">Inventario</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Suscríbete</h3>
+        <p>Recibe novedades exclusivas.</p>
+        <form id="subscribeForm" action="https://formspree.io/f/TU_FORMSPREE_ID" method="POST">
+          <input type="hidden" name="_subject" value="Nueva suscripción">
+          <div class="form-group">
+            <input type="email" name="email" class="form-control" placeholder="Tu email" required>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%; padding:0.6rem;">Suscribir</button>
+        </form>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2025 LuxAuto. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <div id="lightbox">
+    <button id="closeLightbox" aria-label="Cerrar ventana modal">
+      <i class="fas fa-times"></i>
+    </button>
+    <img id="lightboxImg" src="images/placeholder.png" alt="Imagen ampliada del vehículo">
+  </div>
+
+  <script src="main.js" defer></script>
+  <p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="¡CSS Válido!" >
+    </a>
+  </p>
+</body>
+</html>
